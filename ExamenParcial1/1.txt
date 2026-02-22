@@ -1,0 +1,6 @@
+cd /etc; ls| grep cron
+
+cd /etc -> muévete del directorio actual al /etc. Después ejectura lo siguiente...
+ls -> lista los archivos y carpetas quee están en /etc
+| -> toma la salida y mándala como entrada al siguiente comando, no la imprimas en terminal
+grep cron -> filtra la entrada y muestra en pantalla sólo lo que contiene "cron"

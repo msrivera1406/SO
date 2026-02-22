@@ -1,0 +1,5 @@
+echo "alias code=codium" >> .bashrc
+
+echo "alias code=codium" -> envía a la salida stándar el texto entre comillas 
+>> -> se intercepta la salida y lo dirige al final del archivo especificado
+.bashrc -> es un archivo de configuración que se ejecuta cada que abres la terminal. Al añadirle esa línea, se crea un alias para que al escribir "code" en la terminal se ejecute codium

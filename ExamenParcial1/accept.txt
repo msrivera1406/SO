@@ -1,0 +1,8 @@
+1.txt
+2.txt
+3.txt
+4
+4.cpp
+accept.txt
+salida_p4.txt
+87

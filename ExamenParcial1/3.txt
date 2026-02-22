@@ -1,0 +1,7 @@
+echo $PATH; export PATH=/usr/bin/vim:$PATH
+
+echo $PATH -> muestra en pantalla el contenido de PATH
+PATH= -> le asigna un nuevo valor a la variable PATH
+/usr/bin/vim -> pone la ruta de una carpeta al principio de la lista
+:$PATH -> después de lo nuevo, añade todo lo que ya tenía PATH antes
+export -> garantiza que el cambio se herede a cualquier proceso que se abra
